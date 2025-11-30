@@ -1,0 +1,23 @@
+# Ignore the output data (Your Library)
+*.csv
+*.json
+*.xlsx
+
+# Ignore Python system files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Ignore Virtual Environments (Heavy folders)
+venv/
+.env
+env/
+
+# Ignore Agent/IDE files
+.vscode/
+.antigravity/
+
+# Ignore Debug files
+debug_page.html
+debug_error.png
+inspect_html.py
